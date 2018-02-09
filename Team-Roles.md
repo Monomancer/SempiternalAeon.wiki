@@ -1,4 +1,4 @@
-Andrew Oslica:
+Andrew Oslica: front end/UI and some art creation
 
 Benjamin Kauppi: Ideally anything/everything except UI. Feels strongest with mechanics, systems, algorithms, et cetera. Some experience with databases.
 
