@@ -2,4 +2,4 @@ Andrew Oslica:
 
 Benjamin Kauppi: Ideally anything/everything except UI. Feels strongest with mechanics, systems, algorithms, et cetera. Some experience with databases.
 
-Justin Cole: 
+Justin Cole: Oversees mob and loot generation. Will be responsible for the communication around tasks associated with these aspects of the game as well as reviewing and approving the related code.
