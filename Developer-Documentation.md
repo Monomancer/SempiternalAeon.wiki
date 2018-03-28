@@ -8,8 +8,8 @@ With Unity projects, it is much easier to understand the code structure if you c
 
 
 In general:  
--UI elements and overlays that follow the player view should be displayed in the canvas  
-   (which, to those unfamiliar with unity is it's own separate entity, and anything that is placed on it is displayed on the screen relative to screen size and canvas, and travels with the camera, rather than at fixed point in the world)
+-UI elements and overlays that follow the player view should be displayed in the canvas    
+     (which, to those unfamiliar with unity is it's own separate entity, and anything that is placed on it is displayed on the screen relative to screen size and canvas, and travels with the camera, rather than at fixed point in the world)
 -Incapsulate things in larger parent objects whenever possible
       for example you'll notice that the collision detectors for the player (ground and ceiling) are both stored inside of the parent object "player" along with the Main Camera. This allows us to move the player, all player components, and the camera all as a single object. This makes it so that making small, simple changes is easy because we don't have to realign everything every time.  
 -If something is going to be used more than once, make it into a Prefab:  
