@@ -4,7 +4,9 @@ and the offical C# website
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions  
   
   
-With Unity projects, it is much easier to understand the code structure if you can visualize it.  
+With Unity projects, it is much easier to understand the code structure if you can visualize it. So we recommend just downloading the Unity program and opening the project to see for yourself!
+
+
 In general:  
 -UI elements and overlays that follow the player view should be displayed in the canvas  
   (which, to those unfamiliar with unity is it's own separate entity, and anything that is placed on it is   
