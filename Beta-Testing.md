@@ -32,6 +32,6 @@
 # Test Cases: 
 
 1. **Kill a monster**:
- _Target_: The goal is to test whether or not monsters can be killed.
+  _Target_: The goal is to test whether or not monsters can be killed.
 _Testing Procedure_: I will press the left mouse button or the left control key to make sure my player can attack. Then I will press either of the attack buttons while facing the monster and the monster is in range of my attack to see if it deals damagae, and if the monster eventually dies.
 _Expected Outcome_: I expect that my character will play an attack animation in the direction I am facing when I press either of the attack buttons. When I am facing the monster and it is in range, I expect a visual cue indicating I am dealing damage, and after enough hits, I expect the monster to die.
