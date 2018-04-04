@@ -1,6 +1,6 @@
 # Use Cases:
 
-1. kill a monster:  
+1. **Kill a Monster**:  
   As a person who plays videogames I will start a new game by clicking on the button in the main menu which says "new game"  
   I will then click on the signpost in the bottom left corner of the screen.   
   Once I have clicked on the signpost I will see my character in a two dimensional view, from the side.  
@@ -9,13 +9,13 @@
   I will then repeatedly press the left mouse button, or the left control key to attack the monster. My character will attack in the direction that my character is currently facing so I will also make sure my character is facing the monster I am trying to kill. I will press the attack button until the monster disappears.  
   If I die (meaning my characters HP is decreased to zero) I will restart this procedure and try again.
 
-2. Pick up a coin:  
+2. **Pick up a coin**:  
   As a person who plays videogames I will start a new game (following the procedure in the previous use case until the signpost is clicked) then I will press the right arrow key or "d" button to move to the right until I find a coin on the ground. If I run into any monsters I will kill them (following the previous procedure)  
   Once I find a coin (either on the ground or a coin that a monster dropped when it died) I will walk into the coin, causing it to disappear. Picking up the coin will increase the number at the top of the screen.  
    If I die (meaning my characters HP is decreased to zero) I will restart the procedure and try again.
   
   
-3. Complete a quest:  
+3. **Complete a quest**:  
   As a person who plays videogames I will start a new game by clicking on the button in the main menu which says "new game"
   I will then click on the door on the right of the screen labeled "quests"  
   I will then press accept to accept the quest.  
@@ -23,7 +23,7 @@
   After I have clicked on the signpost I will follow the procedure from the first use case to kill 5 of the bat monsters.  
    If I die (meaning my characters HP is decreased to zero) I will restart the procedure and try again.
 
-4. Explore the area:  
+4. **Explore the area**:  
   As a person who plays videogames I will start a new game (following the procedure in the first use case until the signpost is clicked)  
   I will then walk to the right by pressing the "d" or right arrow key.  
   If I run into any monsters I will follow the first use case to kill them, or I will press space to jump over them and continue walking to try to avoid them.  
@@ -31,7 +31,7 @@
 
 # Test Cases: 
 
-1. Kill a monster.
+1. **Kill a monster**.
 Target: The goal is to test whether or not monsters can be killed.
 Testing Procedure: I will press the left mouse button or the left control key to make sure my player can attack. Then I will press either of the attack buttons while facing the monster and the monster is in range of my attack to see if it deals damagae, and if the monster eventually dies.
 Expected Outcome: I expect that my character will play an attack animation in the direction I am facing when I press either of the attack buttons. When I am facing the monster and it is in range, I expect a visual cue indicating I am dealing damage, and after enough hits, I expect the monster to die.
