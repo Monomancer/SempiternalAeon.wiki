@@ -32,15 +32,15 @@
 # Test Cases: 
 
 1. **Kill a monster**:  
-_Target_: The goal is to test whether or not monsters can be killed.
-_Testing Procedure_: I will press the left mouse button or the left control key to make sure my player can attack. Then I will press either of the attack buttons while facing the monster and the monster is in range of my attack to see if it deals damagae, and if the monster eventually dies.
+_Target_: The goal is to test whether or not monsters can be killed.  
+_Testing Procedure_: I will press the left mouse button or the left control key to make sure my player can attack. Then I will press either of the attack buttons while facing the monster and the monster is in range of my attack to see if it deals damagae, and if the monster eventually dies.  
 _Expected Outcome_: I expect that my character will play an attack animation in the direction I am facing when I press either of the attack buttons. When I am facing the monster and it is in range, I expect a visual cue indicating I am dealing damage, and after enough hits, I expect the monster to die.
 
 
 2. **Pick up a coin**:  
-Target: The target is to obtain a coin and have it show that your coin count has increased on the
+_Target_: The target is to obtain a coin and have it show that your coin count has increased on the
 top middle part of the screen.  
-Testing Procedure: In the game, use the movement keys (A,S,D,W) and space to move around the map to find a coin. Walk overthe coin and it will disapear. A coin can also be obtained by killing a monster from the first user case.
+_Testing Procedure_: In the game, use the movement keys (A,S,D,W) and space to move around the map to find a coin. Walk overthe coin and it will disapear. A coin can also be obtained by killing a monster from the first user case.
 After killing the monster, walk over the coin that appears on the ground.  
-Expected Outcome: After following the testing procedure, the coin on the ground should disappear and the coin count
+_Expected Outcome_: After following the testing procedure, the coin on the ground should disappear and the coin count
 in the top middle of the screen will increase by one.
