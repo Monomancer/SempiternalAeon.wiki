@@ -1,4 +1,4 @@
-Use cases:
+# Use Cases:
 
 1. kill a monster:  
   As a person who plays videogames I will start a new game by clicking on the button in the main menu which says "new game"  
@@ -28,3 +28,10 @@ Use cases:
   I will then walk to the right by pressing the "d" or right arrow key.  
   If I run into any monsters I will follow the first use case to kill them, or I will press space to jump over them and continue walking to try to avoid them.  
   I will continue walking to the right until I reach an area which looks different from the area that I started in.  
+
+# Test Cases: 
+
+1. Kill a monster.
+Target: The goal is to test whether or not monsters can be killed.
+Testing Procedure: I will press the left mouse button or the left control key to make sure my player can attack. Then I will press either of the attack buttons while facing the monster and the monster is in range of my attack to see if it deals damagae, and if the monster eventually dies.
+Expected Outcome: I expect that my character will play an attack animation in the direction I am facing when I press either of the attack buttons. When I am facing the monster and it is in range, I expect a visual cue indicating I am dealing damage, and after enough hits, I expect the monster to die.
