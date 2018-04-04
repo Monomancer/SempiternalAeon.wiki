@@ -37,14 +37,10 @@ _Testing Procedure_: I will press the left mouse button or the left control key 
 _Expected Outcome_: I expect that my character will play an attack animation in the direction I am facing when I press either of the attack buttons. When I am facing the monster and it is in range, I expect a visual cue indicating I am dealing damage, and after enough hits, I expect the monster to die.
 
 
-2. Pick up a coin
-Target:
-The target is to obtain a coin and have it show that your coin count has increased on the
-top middle part of the screen.
-Testing Procedure:
-In the game, use the movement keys (A,S,D,W) and space to move around the map to find a coin. Walk over
-the coin and it will disapear. A coin can also be obtained by killing a monster from the first user case.
-After killing the monster, walk over the coin that appears on the ground.
-Expected Outcome:
-After following the testing procedure, the coin on the ground should disappear and the coin count
+2. **Pick up a coin**:  
+Target: The target is to obtain a coin and have it show that your coin count has increased on the
+top middle part of the screen.  
+Testing Procedure: In the game, use the movement keys (A,S,D,W) and space to move around the map to find a coin. Walk overthe coin and it will disapear. A coin can also be obtained by killing a monster from the first user case.
+After killing the monster, walk over the coin that appears on the ground.  
+Expected Outcome: After following the testing procedure, the coin on the ground should disappear and the coin count
 in the top middle of the screen will increase by one.
